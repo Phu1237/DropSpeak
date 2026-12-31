@@ -16,7 +16,7 @@ val JetBrainsMonoFontFamily = FontFamily(
     Font(R.font.jetbrains_mono, FontWeight.Normal)
 )
 
-val LoaBaoTypography = Typography(
+val DropSpeakTypography = Typography(
     displaySmall = TextStyle(
         fontFamily = BeVietnamProFontFamily,
         fontWeight = FontWeight.Bold,

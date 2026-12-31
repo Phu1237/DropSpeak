@@ -63,7 +63,7 @@ private val DarkColorScheme = darkColorScheme(
     outlineVariant = DarkOutlineVariant
 )
 
-val LoaBaoShapes = Shapes(
+val DropSpeakShapes = Shapes(
     extraSmall = RoundedCornerShape(6.dp),
     small = RoundedCornerShape(10.dp),
     medium = RoundedCornerShape(16.dp),
@@ -72,7 +72,7 @@ val LoaBaoShapes = Shapes(
 )
 
 @Composable
-fun LoaBaoTheme(
+fun DropSpeakTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit
 ) {
@@ -80,8 +80,8 @@ fun LoaBaoTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = LoaBaoTypography,
-        shapes = LoaBaoShapes,
+        typography = DropSpeakTypography,
+        shapes = DropSpeakShapes,
         content = content
     )
 }

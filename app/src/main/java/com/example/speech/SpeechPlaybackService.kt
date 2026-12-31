@@ -13,7 +13,7 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
-import com.example.LoaBaoApplication
+import com.example.DropSpeakApplication
 import com.example.MainActivity
 import com.example.R
 import kotlinx.coroutines.CoroutineScope
@@ -36,7 +36,7 @@ class SpeechPlaybackService : Service() {
     private var lastActivityTimestampMs: Long = 0L
 
     private val speechEngine: SpeechEngineManager
-        get() = (application as LoaBaoApplication).container.speechEngine
+        get() = (application as DropSpeakApplication).container.speechEngine
 
     override fun onBind(intent: Intent?): IBinder? = null
 

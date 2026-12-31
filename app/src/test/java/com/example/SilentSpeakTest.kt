@@ -33,7 +33,7 @@ class SilentSpeakTest {
 
         assertTrue("Expected SilentSpeakActivity to finish immediately", activity.isFinishing)
 
-        val shadowApp = Shadows.shadowOf(ApplicationProvider.getApplicationContext<LoaBaoApplication>())
+        val shadowApp = Shadows.shadowOf(ApplicationProvider.getApplicationContext<DropSpeakApplication>())
         val nextActivity = shadowApp.nextStartedActivity
         assertNull("Expected MainActivity NOT to be launched", nextActivity)
 
@@ -56,13 +56,13 @@ class SilentSpeakTest {
 
         assertTrue("Expected SilentSpeakActivity to finish immediately", activity.isFinishing)
 
-        val shadowApp = Shadows.shadowOf(ApplicationProvider.getApplicationContext<LoaBaoApplication>())
+        val shadowApp = Shadows.shadowOf(ApplicationProvider.getApplicationContext<DropSpeakApplication>())
         assertNull("Expected MainActivity NOT to be launched", shadowApp.nextStartedActivity)
     }
 
     @Test
     fun `IncomingIntentParser parses ACTION_SPEAK intent`() {
-        val context = ApplicationProvider.getApplicationContext<LoaBaoApplication>()
+        val context = ApplicationProvider.getApplicationContext<DropSpeakApplication>()
         val intent = Intent(IncomingIntentParser.ACTION_SPEAK).apply {
             putExtra(IncomingIntentParser.EXTRA_SOURCE, "Tasker")
             putExtra(IncomingIntentParser.EXTRA_TITLE, "Reminder")

@@ -7,14 +7,14 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import com.example.intake.IncomingIntentParser
-import com.example.ui.LoaBaoApp
+import com.example.ui.DropSpeakApp
 import com.example.ui.ReaderViewModel
-import com.example.ui.theme.LoaBaoTheme
+import com.example.ui.theme.DropSpeakTheme
 
 class MainActivity : ComponentActivity() {
 
     private val viewModel: ReaderViewModel by viewModels {
-        val container = (application as LoaBaoApplication).container
+        val container = (application as DropSpeakApplication).container
         ReaderViewModel.Factory(
             appContext = applicationContext,
             messageRepository = container.messageRepository,
@@ -33,8 +33,8 @@ class MainActivity : ComponentActivity() {
         }
 
         setContent {
-            LoaBaoTheme {
-                LoaBaoApp(viewModel = viewModel)
+            DropSpeakTheme {
+                DropSpeakApp(viewModel = viewModel)
             }
         }
     }

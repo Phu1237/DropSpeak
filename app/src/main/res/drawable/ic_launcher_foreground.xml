@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_loabao_foreground_1798695273568"
+        android:drawable="@drawable/ic_dropspeak_foreground"
         android:gravity="center" />
 </layer-list>

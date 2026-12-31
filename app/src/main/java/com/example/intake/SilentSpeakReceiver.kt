@@ -3,7 +3,7 @@ package com.example.intake
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import com.example.LoaBaoApplication
+import com.example.DropSpeakApplication
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -22,7 +22,7 @@ class SilentSpeakReceiver : BroadcastReceiver() {
             referrer = null
         ) ?: return
 
-        val app = context.applicationContext as? LoaBaoApplication ?: return
+        val app = context.applicationContext as? DropSpeakApplication ?: return
         val pendingResult = goAsync()
 
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {

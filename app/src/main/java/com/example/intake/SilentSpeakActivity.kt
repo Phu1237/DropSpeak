@@ -3,7 +3,7 @@ package com.example.intake
 import android.app.Activity
 import android.os.Build
 import android.os.Bundle
-import com.example.LoaBaoApplication
+import com.example.DropSpeakApplication
 import com.example.speech.SpeechPlaybackService
 
 /**
@@ -27,7 +27,7 @@ class SilentSpeakActivity : Activity() {
             // Start the playback keep-alive service while this activity is in the foreground
             // so Android does not freeze the process after finish().
             SpeechPlaybackService.startForIncoming(this)
-            val coordinator = (application as LoaBaoApplication).container.incomingCoordinator
+            val coordinator = (application as DropSpeakApplication).container.incomingCoordinator
             coordinator.ingestMessageAsync(
                 incoming = parsed,
                 forceSpeak = false,

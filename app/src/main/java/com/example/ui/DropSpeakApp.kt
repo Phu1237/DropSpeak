@@ -118,7 +118,7 @@ private val destinations = listOf(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LoaBaoApp(
+fun DropSpeakApp(
     viewModel: ReaderViewModel
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()

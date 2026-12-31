@@ -20,7 +20,7 @@ class AppContainer(application: Application) {
     )
 }
 
-class LoaBaoApplication : Application() {
+class DropSpeakApplication : Application() {
     lateinit var container: AppContainer
         private set
 
