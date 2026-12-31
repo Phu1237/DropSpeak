@@ -16,8 +16,8 @@ android {
     applicationId = "com.phu1237.dropspeak"
     minSdk = 24
     targetSdk = 37
-    versionCode = 4
-    versionName = "4.0"
+    versionCode = 1
+    versionName = "0.1"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }

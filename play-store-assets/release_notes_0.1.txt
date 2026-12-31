@@ -1,0 +1,17 @@
+<vi-VN>
+Bản phát hành 0.1 của DropSpeak:
+• Đọc to nội dung từ ứng dụng khác mà không cần quyền đọc thông báo hay trợ năng.
+• Nhận tin nhanh qua Chia sẻ, bôi đen chọn chữ, bộ nhớ tạm, Deep Link và Intent/Broadcast (Tasker, MacroDroid).
+• Đọc ngầm mượt mà không cần mở ứng dụng, hoạt động hoàn toàn ngoại tuyến.
+• Hộp đọc cục bộ hỗ trợ tìm kiếm, ghim tin, nghe lại và chế độ im lặng.
+• Tùy chỉnh tốc độ, cao độ, ngôn ngữ giọng đọc và rút gọn đường dẫn web.
+</vi-VN>
+
+<en-US>
+Initial 0.1 release of DropSpeak:
+• Read content aloud from other apps without notification or accessibility permissions.
+• Receive text via Share, text selection, clipboard, Deep Links, and Intents/Broadcasts (Tasker, MacroDroid).
+• Instant background speech playback without leaving your current app—100% offline.
+• Local Inbox with search, pinning, replay, queue controls, and quiet mode.
+• Tune speech rate, pitch, language, source prefix, and link shortening.
+</en-US>
