@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DropSpeak</title>
+  <meta name="description" content="Privacy Policy for DropSpeak (com.phu1237.dropspeak) Android application." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: #134e4a;
+        --accent-text: #99f6e4;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.7;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      width: fit-content;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .lang-switch button {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .summary-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+    }
+
+    .summary-box strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <span class="badge">DropSpeak · Android App</span>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="meta" id="page-meta">
+          Package: <code>com.phu1237.dropspeak</code> · Last updated: December 31, 2026
+        </p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button type="button" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <article id="content-en" lang="en">
+      <div class="summary-box">
+        <strong>Privacy at a Glance</strong>
+        DropSpeak works completely offline on your device. We do not collect, transmit, sell, or share your personal data or spoken content with any developer servers or third parties.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>DropSpeak</strong> (<code>com.phu1237.dropspeak</code>) handles information when you use the application. DropSpeak is designed to read text aloud immediately when you explicitly send or share content from other apps without requiring notification access or accessibility permissions.
+      </p>
+
+      <h2>2. Information We Do Not Collect</h2>
+      <p>DropSpeak does <strong>not</strong> request internet access (<code>INTERNET</code> permission) and does <strong>not</strong> collect or transmit any personal data to external servers. Specifically, DropSpeak does not:</p>
+      <ul>
+        <li>Require account registration, login, or personal identifiers.</li>
+        <li>Track your location, contacts, messages, call logs, camera, or microphone.</li>
+        <li>Use Notification Listener (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) or Accessibility (<code>BIND_ACCESSIBILITY_SERVICE</code>) permissions.</li>
+        <li>Include third-party advertising SDKs, analytics trackers, or crash-reporting telemetry.</li>
+      </ul>
+
+      <h2>3. Information Processed Locally on Your Device</h2>
+      <p>All content processing happens strictly on your device:</p>
+      <ul>
+        <li>
+          <strong>Incoming Text Content:</strong> Text that you choose to send to DropSpeak via Android Share, text selection (<em>Read with DropSpeak</em>), clipboard paste, deep links (<code>dropspeak://speak</code>), or automation intents/broadcasts (<code>com.phu1237.dropspeak.ACTION_SPEAK</code>) is saved locally in the app’s on-device Inbox database so you can replay, pin, search, or delete items.
+        </li>
+        <li>
+          <strong>Voice &amp; App Preferences:</strong> Settings such as speech rate, pitch, language, quiet mode, auto-speak behavior, and maximum spoken length are stored locally on your device.
+        </li>
+        <li>
+          <strong>Device Text-to-Speech (TTS):</strong> DropSpeak passes your text locally to the Android Text-to-Speech engine installed and selected on your device solely to generate spoken audio. The behavior of your chosen system TTS engine is governed by its own provider’s privacy policy (such as Google or your device manufacturer).
+        </li>
+      </ul>
+
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li>
+          <code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Used solely to keep audio playback active while an alert is being read aloud in the background so speech is not abruptly cut off.
+        </li>
+      </ul>
+
+      <h2>5. Data Storage, Backup, and Deletion</h2>
+      <p>
+        Your alert history and preferences remain stored locally on your Android device. You have full control over your data at all times:
+      </p>
+      <ul>
+        <li>Delete individual alerts or clear unpinned history directly inside the DropSpeak Inbox.</li>
+        <li>Remove all locally stored data by clearing the app’s storage in Android Settings or uninstalling DropSpeak.</li>
+      </ul>
+      <p>
+        If Android Auto Backup is enabled in your device’s system settings, Android may back up local app data to your personal Google account according to your device’s backup configuration.
+      </p>
+
+      <h2>6. Children’s Privacy</h2>
+      <p>
+        Because DropSpeak does not collect or transmit any personal information from any user, it does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your region).
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if the app’s features change. Any updates will be published on this page with a revised “Last updated” date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or DropSpeak, please contact the developer at:
+        <br />
+        Email: <a href="mailto:phuvip867@gmail.com">phuvip867@gmail.com</a>
+      </p>
+    </article>
+
+    <!-- VIETNAMESE VERSION -->
+    <article id="content-vi" lang="vi" hidden>
+      <div class="summary-box">
+        <strong>Tóm tắt quyền riêng tư</strong>
+        DropSpeak hoạt động hoàn toàn ngoại tuyến ngay trên thiết bị của bạn. Ứng dụng không thu thập, không gửi đi, không bán và không chia sẻ dữ liệu cá nhân hay nội dung văn bản của bạn cho bất kỳ máy chủ hay bên thứ ba nào.
+      </div>
+
+      <h2>1. Giới thiệu</h2>
+      <p>
+        Chính sách quyền riêng tư này giải thích cách ứng dụng <strong>DropSpeak</strong> (<code>com.phu1237.dropspeak</code>) xử lý thông tin khi bạn sử dụng ứng dụng. DropSpeak giúp đọc to ngay lập tức các nội dung bạn chủ động gửi hoặc chia sẻ từ ứng dụng khác mà không cần cấp quyền đọc thông báo hay quyền trợ năng.
+      </p>
+
+      <h2>2. Thông tin chúng tôi KHÔNG thu thập</h2>
+      <p>DropSpeak <strong>không</strong> yêu cầu quyền truy cập Internet (<code>INTERNET</code>) và <strong>không</strong> thu thập hay truyền bất kỳ dữ liệu cá nhân nào ra máy chủ bên ngoài. Cụ thể, DropSpeak không:</p>
+      <ul>
+        <li>Yêu cầu tạo tài khoản, đăng nhập hoặc cung cấp thông tin định danh cá nhân.</li>
+        <li>Truy cập vị trí, danh bạ, tin nhắn, nhật ký cuộc gọi, camera hoặc micro.</li>
+        <li>Yêu cầu quyền Đọc thông báo (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) hoặc Dịch vụ trợ năng (<code>BIND_ACCESSIBILITY_SERVICE</code>).</li>
+        <li>Tích hợp SDK quảng cáo, công cụ phân tích theo dõi người dùng hay gửi dữ liệu đo lường từ xa.</li>
+      </ul>
+
+      <h2>3. Thông tin được xử lý cục bộ trên thiết bị</h2>
+      <p>Mọi quá trình xử lý nội dung chỉ diễn ra trực tiếp trên thiết bị của bạn:</p>
+      <ul>
+        <li>
+          <strong>Nội dung văn bản gửi đến:</strong> Văn bản bạn chủ động gửi sang DropSpeak qua tính năng Chia sẻ (Share), bôi đen chọn văn bản (<em>Read with DropSpeak</em>), dán từ bộ nhớ tạm (Clipboard), liên kết sâu (<code>dropspeak://speak</code>) hoặc Intent/Broadcast tự động hóa (<code>com.phu1237.dropspeak.ACTION_SPEAK</code>) chỉ được lưu cục bộ trong hộp thư của ứng dụng trên máy để bạn nghe lại, ghim, tìm kiếm hoặc xóa.
+        </li>
+        <li>
+          <strong>Cài đặt giọng đọc và ứng dụng:</strong> Các tùy chọn như tốc độ đọc, cao độ giọng, ngôn ngữ, chế độ im lặng, tự động đọc và giới hạn độ dài đọc chỉ được lưu cục bộ trên thiết bị.
+        </li>
+        <li>
+          <strong>Bộ chuyển văn bản thành giọng nói (TTS) của thiết bị:</strong> DropSpeak chuyển văn bản cục bộ tới công cụ Text-to-Speech được cài đặt và chọn sẵn trên thiết bị Android của bạn chỉ để phát âm thanh. Công cụ TTS hệ thống tuân theo chính sách quyền riêng tư của nhà cung cấp tương ứng (ví dụ: Google hoặc nhà sản xuất thiết bị).
+        </li>
+      </ul>
+
+      <h2>4. Quyền hệ thống được sử dụng</h2>
+      <ul>
+        <li>
+          <code>FOREGROUND_SERVICE</code> và <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Chỉ dùng để duy trì phát âm thanh nền ổn định trong thời gian ngắn khi ứng dụng đang đọc nội dung, tránh bị hệ thống ngắt giữa chừng.
+        </li>
+      </ul>
+
+      <h2>5. Lưu trữ, sao lưu và xóa dữ liệu</h2>
+      <p>
+        Lịch sử nội dung và cài đặt của bạn chỉ nằm trên thiết bị Android của bạn. Bạn toàn quyền kiểm soát và xóa dữ liệu bất cứ lúc nào:
+      </p>
+      <ul>
+        <li>Xóa từng mục riêng lẻ hoặc xóa toàn bộ lịch sử chưa ghim ngay trong ứng dụng DropSpeak.</li>
+        <li>Xóa toàn bộ dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt DropSpeak.</li>
+      </ul>
+      <p>
+        Nếu bạn bật tính năng Sao lưu tự động (Android Auto Backup) trong cài đặt hệ thống, Android có thể sao lưu dữ liệu cục bộ của ứng dụng lên tài khoản Google cá nhân của bạn theo tùy chọn sao lưu của thiết bị.
+      </p>
+
+      <h2>6. Quyền riêng tư của trẻ em</h2>
+      <p>
+        Vì DropSpeak không thu thập hay gửi đi bất kỳ thông tin cá nhân nào của người dùng, ứng dụng không cố ý thu thập dữ liệu cá nhân từ trẻ em dưới 13 tuổi (hoặc độ tuổi tương đương theo quy định pháp luật địa phương).
+      </p>
+
+      <h2>7. Thay đổi chính sách quyền riêng tư</h2>
+      <p>
+        Chính sách quyền riêng tư này có thể được cập nhật theo thời gian nếu ứng dụng có thay đổi về tính năng. Mọi thay đổi sẽ được đăng tải trên trang này cùng ngày cập nhật mới nhất.
+      </p>
+
+      <h2>8. Liên hệ</h2>
+      <p>
+        Nếu bạn có câu hỏi hoặc yêu cầu liên quan đến Chính sách quyền riêng tư của DropSpeak, vui lòng liên hệ nhà phát triển qua:
+        <br />
+        Email: <a href="mailto:phuvip867@gmail.com">phuvip867@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      <span id="footer-text">© 2026 DropSpeak. All rights reserved.</span>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isVi = lang === 'vi';
+      document.documentElement.lang = isVi ? 'vi' : 'en';
+      document.getElementById('content-en').hidden = isVi;
+      document.getElementById('content-vi').hidden = !isVi;
+      document.getElementById('btn-en').classList.toggle('active', !isVi);
+      document.getElementById('btn-vi').classList.toggle('active', isVi);
+      document.getElementById('page-title').textContent = isVi ? 'Chính sách quyền riêng tư' : 'Privacy Policy';
+      document.getElementById('page-meta').innerHTML = isVi
+        ? 'Mã gói: <code>com.phu1237.dropspeak</code> · Cập nhật lần cuối: 31/12/2026'
+        : 'Package: <code>com.phu1237.dropspeak</code> · Last updated: December 31, 2026';
+      document.getElementById('footer-text').textContent = isVi
+        ? '© 2026 DropSpeak. Bảo lưu mọi quyền.'
+        : '© 2026 DropSpeak. All rights reserved.';
+    }
+  </script>
+</body>
+</html>
