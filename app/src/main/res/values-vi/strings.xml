@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">DropSpeak</string>
+    <string name="process_text_label">Đọc bằng DropSpeak</string>
+    <string name="share_target_label">Đọc thông báo ngay</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Hộp đọc</string>
+    <string name="nav_connect">Kết nối</string>
+    <string name="nav_voice">Giọng đọc</string>
+
+    <!-- Zero-permission badge -->
+    <string name="zero_permission_badge">Không cần quyền thông báo</string>
+    <string name="zero_permission_subtitle">Nhận nội dung qua Chia sẻ, Chọn văn bản hoặc Liên kết</string>
+
+    <!-- Now speaking deck -->
+    <string name="status_speaking">Đang đọc thông báo</string>
+    <string name="status_ready">Sẵn sàng nhận nội dung</string>
+    <string name="status_quiet">Chế độ im lặng đang bật</string>
+    <string name="status_tts_loading">Đang khởi tạo giọng đọc…</string>
+    <string name="status_tts_unavailable">Thiết bị chưa bật bộ đọc giọng nói</string>
+    <string name="queue_count_format">+%1$d chờ đọc</string>
+    <string name="deck_idle_hint">Chia sẻ văn bản từ ứng dụng khác để tự động đọc ngay</string>
+    <string name="deck_skip_label">Tin tiếp</string>
+    <string name="cd_stop_speaking">Dừng đọc</string>
+    <string name="cd_skip_next">Bỏ qua tin hiện tại</string>
+    <string name="cd_replay_message">Đọc lại tin này</string>
+    <string name="cd_toggle_quiet">Bật hoặc tắt chế độ im lặng</string>
+
+    <!-- Feed & actions -->
+    <string name="action_paste_clipboard">Đọc từ bộ nhớ tạm</string>
+    <string name="action_quick_compose">Gửi thử</string>
+    <string name="action_clear_history">Xóa lịch sử</string>
+    <string name="search_placeholder">Tìm nguồn hoặc nội dung…</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_pinned">Đã ghim</string>
+    <string name="empty_feed_title">Chưa có nội dung nào gửi tới</string>
+    <string name="empty_feed_desc">Chia sẻ văn bản từ bất kỳ ứng dụng nào, bôi đen chọn “Đọc bằng DropSpeak”, hoặc dán nhanh từ bộ nhớ tạm để nghe đọc như thông báo.</string>
+    <string name="empty_filter_title">Không tìm thấy tin phù hợp</string>
+    <string name="empty_filter_desc">Thử đổi bộ lọc hoặc từ khóa tìm kiếm khác.</string>
+
+    <!-- Card content descriptions & labels -->
+    <string name="priority_urgent">Khẩn cấp</string>
+    <string name="priority_normal">Thông thường</string>
+    <string name="channel_share">Chia sẻ</string>
+    <string name="channel_process_text">Chọn chữ</string>
+    <string name="channel_deep_link">Liên kết</string>
+    <string name="channel_clipboard">Bộ nhớ tạm</string>
+    <string name="channel_manual">Gửi thử</string>
+    <string name="card_speaking_now">Đang đọc</string>
+    <string name="card_replay_label">Nghe lại</string>
+    <string name="time_just_now">Vừa xong</string>
+    <string name="time_minutes_ago">%1$d phút</string>
+    <string name="cd_play_message">Đọc thông báo</string>
+    <string name="cd_pin_message">Ghim thông báo</string>
+    <string name="cd_unpin_message">Bỏ ghim thông báo</string>
+    <string name="cd_delete_message">Xóa thông báo</string>
+    <string name="cd_copy_message">Sao chép nội dung</string>
+    <string name="cd_empty_illustration">Minh họa thẻ thông báo chuyển thành sóng âm</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+    <string name="cd_close_sheet">Đóng</string>
+
+    <!-- Detail sheet -->
+    <string name="detail_spoken_preview_label">Câu đọc thành tiếng</string>
+
+    <!-- Fallback sources -->
+    <string name="source_other_app">Ứng dụng khác</string>
+    <string name="source_selected_text">Văn bản đã chọn</string>
+    <string name="title_selected_text">Đoạn văn bản chọn đọc</string>
+    <string name="source_deep_link">Liên kết tự động</string>
+    <string name="source_automation">Tự động hóa</string>
+    <string name="source_clipboard">Bộ nhớ tạm</string>
+    <string name="source_quick_test">Thông báo gửi thử</string>
+    <string name="source_quick_default">Thông báo nhanh</string>
+
+    <!-- Connect & Integrations -->
+    <string name="connect_header_title">Nhận tin không cần quyền</string>
+    <string name="connect_header_body">DropSpeak hoạt động hoàn toàn riêng tư mà không xin quyền đọc thông báo hệ thống hay trợ năng. Chọn một trong các cách sau để gửi nội dung từ ứng dụng khác:</string>
+    <string name="connect_method_share_title">1. Chia sẻ từ ứng dụng khác</string>
+    <string name="connect_method_share_desc">Trong Zalo, Messenger, Gmail, trình duyệt hoặc tin nhắn, chọn Chia sẻ → DropSpeak để tự động đọc ngay mà không cần mở ứng dụng.</string>
+    <string name="connect_method_select_title">2. Bôi đen văn bản bất kỳ</string>
+    <string name="connect_method_select_desc">Nhấn giữ đoạn chữ trên màn hình, mở menu ngữ cảnh và chọn “Đọc bằng DropSpeak” để nghe đọc ngay tại chỗ.</string>
+    <string name="connect_method_deeplink_title">3. Tự động hóa bằng Deep Link</string>
+    <string name="connect_method_deeplink_desc">Gọi liên kết từ phím tắt, MacroDroid, Tasker hoặc ứng dụng khác để đẩy thông báo sang đọc trực tiếp không mở màn hình app.</string>
+    <string name="connect_method_intent_title">4. Gửi Intent hoặc Broadcast trực tiếp</string>
+    <string name="connect_method_intent_desc">Dành cho công cụ tự động hóa gửi Activity Intent hoặc Broadcast với các tham số extra_source, extra_title, extra_text, extra_priority để đọc ngầm ngay.</string>
+    <string name="connect_deeplink_preview">dropspeak://speak?source=Zalo&amp;title=Tin+mới&amp;text=Nội+dung&amp;priority=normal</string>
+    <string name="connect_deeplink_test_uri">dropspeak://speak?source=Zalo&amp;title=Tin+m%E1%BB%9Bi&amp;text=B%E1%BA%A1n+c%C3%B3+l%E1%BB%8Bch+h%E1%BB%8Dp+l%C3%BAc+15+gi%E1%BB%9D&amp;priority=normal</string>
+    <string name="action_copy_template">Sao chép mẫu</string>
+    <string name="action_test_deeplink">Chạy thử</string>
+    <string name="action_copy_intent">Sao chép Action</string>
+    <string name="tester_title">Gửi thử thông báo ngay</string>
+    <string name="tester_source_label">Nguồn gửi (ví dụ: Giao hàng, Zalo, Lịch)</string>
+    <string name="tester_title_label">Tiêu đề ngắn (không bắt buộc)</string>
+    <string name="tester_body_label">Nội dung cần đọc</string>
+    <string name="tester_urgent_label">Ưu tiên khẩn cấp (ngắt để đọc ngay)</string>
+    <string name="tester_submit">Gửi và đọc ngay</string>
+    <string name="preset_delivery_chip">Giao hàng</string>
+    <string name="preset_delivery_source">Giao hàng</string>
+    <string name="preset_delivery_title">Đơn hàng sắp tới</string>
+    <string name="preset_delivery_body">Tài xế đang ở cổng trước, vui lòng chú ý điện thoại để nhận bưu kiện.</string>
+    <string name="preset_chat_chip">Tin nhắn</string>
+    <string name="preset_chat_source">Zalo</string>
+    <string name="preset_chat_title">Minh Anh</string>
+    <string name="preset_chat_body">Chiều nay nhóm mình dời họp sang 15 giờ 30 tại phòng tầng 4 nhé.</string>
+    <string name="preset_urgent_chip">Khẩn cấp</string>
+    <string name="preset_urgent_source">Lịch nhắc</string>
+    <string name="preset_urgent_title">Bắt đầu sau 5 phút</string>
+    <string name="preset_urgent_body">Cuộc gọi trao đổi dự án sắp bắt đầu, kiểm tra micro và đường truyền.</string>
+
+    <!-- Voice settings -->
+    <string name="voice_subtitle">Tinh chỉnh tốc độ, cao độ và cách thông báo được phát ra loa.</string>
+    <string name="voice_section_playback">Giọng nói &amp; Tốc độ</string>
+    <string name="voice_rate_label">Tốc độ đọc</string>
+    <string name="voice_pitch_label">Cao độ giọng</string>
+    <string name="voice_locale_label">Ngôn ngữ giọng đọc</string>
+    <string name="voice_test_button">Đọc thử giọng hiện tại</string>
+    <string name="voice_sample_title">Kiểm tra giọng đọc</string>
+    <string name="voice_sample_body">Xin chào! Đây là giọng đọc thông báo tự động ở tốc độ hiện tại. Bạn có thể chia sẻ nội dung từ bất kỳ ứng dụng nào để nghe ngay.</string>
+    <string name="voice_section_behavior">Kiểu đọc thông báo</string>
+    <string name="voice_auto_speak_title">Tự động đọc khi có tin gửi tới</string>
+    <string name="voice_auto_speak_desc">Đọc thành tiếng ngay khi nhận nội dung từ ứng dụng khác</string>
+    <string name="voice_prefix_title">Đọc tên nguồn trước nội dung</string>
+    <string name="voice_prefix_desc">Ví dụ: “Thông báo từ Zalo: …” thay vì chỉ đọc nội dung</string>
+    <string name="voice_shorten_links_title">Rút gọn đường dẫn web</string>
+    <string name="voice_shorten_links_desc">Thay các đường link dài bằng cụm từ “một liên kết”</string>
+    <string name="voice_quiet_mode_title">Chế độ im lặng</string>
+    <string name="voice_quiet_mode_desc">Vẫn lưu tin gửi tới vào Hộp đọc nhưng không tự phát loa</string>
+    <string name="voice_max_length_label">Giới hạn độ dài mỗi lần đọc</string>
+    <string name="length_short">Ngắn (200 ký tự)</string>
+    <string name="length_medium">Vừa (450 ký tự)</string>
+    <string name="length_full">Toàn bộ</string>
+    <string name="tts_error_init">Không thể khởi động công cụ đọc giọng nói trên thiết bị.</string>
+    <string name="tts_fallback_locale_note">Đang dùng giọng mặc định của thiết bị do chưa cài gói ngôn ngữ đã chọn.</string>
+
+    <!-- Snackbar & confirmation -->
+    <string name="snackbar_copied">Đã sao chép vào bộ nhớ tạm</string>
+    <string name="snackbar_clipboard_empty">Bộ nhớ tạm đang trống</string>
+    <string name="snackbar_deeplink_failed">Không thể mở liên kết thử nghiệm</string>
+    <string name="snackbar_received_format">Đã nhận nội dung từ %1$s</string>
+    <string name="snackbar_cleared_history">Đã xóa lịch sử tin (giữ lại tin đã ghim)</string>
+    <string name="dialog_clear_title">Xóa lịch sử đã nhận?</string>
+    <string name="dialog_clear_body">Các thông báo chưa ghim sẽ bị xóa khỏi thiết bị. Các mục đã ghim vẫn được giữ nguyên.</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_confirm_clear">Xóa ngay</string>
+
+    <!-- Background playback notification -->
+    <string name="notification_channel_playback_name">Đọc thông báo nền</string>
+    <string name="notification_channel_playback_desc">Duy trì giọng đọc khi nhận nội dung từ ứng dụng khác mà không cần mở màn hình</string>
+    <string name="notification_speaking_title">Đang đọc từ %1$s</string>
+    <string name="notification_preparing_title">Đang chuẩn bị đọc…</string>
+    <string name="notification_action_stop">Dừng đọc</string>
+    <string name="notification_action_skip">Bỏ qua</string>
+</resources>

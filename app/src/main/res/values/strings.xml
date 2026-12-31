@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">DropSpeak</string>
+    <string name="process_text_label">Read with DropSpeak</string>
+    <string name="share_target_label">Read alert aloud</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Inbox</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_voice">Voice</string>
+
+    <!-- Zero-permission badge -->
+    <string name="zero_permission_badge">No notification permission required</string>
+    <string name="zero_permission_subtitle">Receive content via Share, Text Selection, or Deep Link</string>
+
+    <!-- Now speaking deck -->
+    <string name="status_speaking">Speaking alert</string>
+    <string name="status_ready">Ready for incoming content</string>
+    <string name="status_quiet">Quiet mode is on</string>
+    <string name="status_tts_loading">Initializing speech engine…</string>
+    <string name="status_tts_unavailable">Text-to-speech is unavailable on this device</string>
+    <string name="queue_count_format">+%1$d queued</string>
+    <string name="deck_idle_hint">Share text from any app to hear it read aloud instantly</string>
+    <string name="deck_skip_label">Next</string>
+    <string name="cd_stop_speaking">Stop</string>
+    <string name="cd_skip_next">Skip current alert</string>
+    <string name="cd_replay_message">Read aloud again</string>
+    <string name="cd_toggle_quiet">Toggle quiet mode</string>
+
+    <!-- Feed & actions -->
+    <string name="action_paste_clipboard">Read clipboard</string>
+    <string name="action_quick_compose">Test alert</string>
+    <string name="action_clear_history">Clear history</string>
+    <string name="search_placeholder">Search source or content…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pinned">Pinned</string>
+    <string name="empty_feed_title">No incoming content yet</string>
+    <string name="empty_feed_desc">Share text from any app, select text and tap “Read with DropSpeak”, or paste from your clipboard to hear it read like an alert.</string>
+    <string name="empty_filter_title">No matching items</string>
+    <string name="empty_filter_desc">Try another filter or search keyword.</string>
+
+    <!-- Card content descriptions & labels -->
+    <string name="priority_urgent">Urgent</string>
+    <string name="priority_normal">Normal</string>
+    <string name="channel_share">Share</string>
+    <string name="channel_process_text">Selection</string>
+    <string name="channel_deep_link">Deep link</string>
+    <string name="channel_clipboard">Clipboard</string>
+    <string name="channel_manual">Test</string>
+    <string name="card_speaking_now">Speaking</string>
+    <string name="card_replay_label">Replay</string>
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_ago">%1$dm ago</string>
+    <string name="cd_play_message">Read alert</string>
+    <string name="cd_pin_message">Pin alert</string>
+    <string name="cd_unpin_message">Unpin alert</string>
+    <string name="cd_delete_message">Delete alert</string>
+    <string name="cd_copy_message">Copy text</string>
+    <string name="cd_empty_illustration">Illustration of an alert card transforming into soundwaves</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close_sheet">Close</string>
+
+    <!-- Detail sheet -->
+    <string name="detail_spoken_preview_label">Spoken announcement preview</string>
+
+    <!-- Fallback sources -->
+    <string name="source_other_app">Other app</string>
+    <string name="source_selected_text">Selected text</string>
+    <string name="title_selected_text">Selected text snippet</string>
+    <string name="source_deep_link">Automation link</string>
+    <string name="source_automation">Automation</string>
+    <string name="source_clipboard">Clipboard</string>
+    <string name="source_quick_test">Test alert</string>
+    <string name="source_quick_default">Quick alert</string>
+
+    <!-- Connect & Integrations -->
+    <string name="connect_header_title">Receive alerts with zero permissions</string>
+    <string name="connect_header_body">DropSpeak stays completely private and never asks for Notification Access or Accessibility permissions. Send content from other apps using any method below:</string>
+    <string name="connect_method_share_title">1. Share from any app</string>
+    <string name="connect_method_share_desc">In Messages, Gmail, Chrome, WhatsApp, or any app, tap Share → DropSpeak to hear it immediately without leaving your current app.</string>
+    <string name="connect_method_select_title">2. Highlight any text</string>
+    <string name="connect_method_select_desc">Long-press to select text anywhere on screen, open the text menu, and tap “Read with DropSpeak” to hear it directly in place.</string>
+    <string name="connect_method_deeplink_title">3. Automate with Deep Links</string>
+    <string name="connect_method_deeplink_desc">Trigger a deep link from Shortcuts, MacroDroid, Tasker, or another app to speak alerts directly without opening the app screen.</string>
+    <string name="connect_method_intent_title">4. Send a direct Intent or Broadcast</string>
+    <string name="connect_method_intent_desc">For automation tools sending an Activity Intent or Broadcast with extras: extra_source, extra_title, extra_text, and extra_priority. Reads immediately in the background.</string>
+    <string name="connect_deeplink_preview">dropspeak://speak?source=Mail&amp;title=New+message&amp;text=Hello+world&amp;priority=normal</string>
+    <string name="connect_deeplink_test_uri">dropspeak://speak?source=Calendar&amp;title=Meeting+soon&amp;text=Your+team+sync+starts+in+10+minutes&amp;priority=normal</string>
+    <string name="action_copy_template">Copy template</string>
+    <string name="action_test_deeplink">Run test</string>
+    <string name="action_copy_intent">Copy Action</string>
+    <string name="tester_title">Send a test alert</string>
+    <string name="tester_source_label">Source (e.g. Delivery, Mail, Calendar)</string>
+    <string name="tester_title_label">Short title (optional)</string>
+    <string name="tester_body_label">Content to read aloud</string>
+    <string name="tester_urgent_label">Urgent priority (interrupt and speak immediately)</string>
+    <string name="tester_submit">Send &amp; speak now</string>
+    <string name="preset_delivery_chip">Delivery</string>
+    <string name="preset_delivery_source">Delivery</string>
+    <string name="preset_delivery_title">Package arriving soon</string>
+    <string name="preset_delivery_body">Your courier is 300 meters away. Please keep your phone nearby for handoff.</string>
+    <string name="preset_chat_chip">Message</string>
+    <string name="preset_chat_source">Messages</string>
+    <string name="preset_chat_title">Alex</string>
+    <string name="preset_chat_body">We moved today’s design review to 3:30 PM in Conference Room 4.</string>
+    <string name="preset_urgent_chip">Urgent</string>
+    <string name="preset_urgent_source">Reminder</string>
+    <string name="preset_urgent_title">Starts in 5 minutes</string>
+    <string name="preset_urgent_body">Your project standup call is starting soon. Check your mic and connection.</string>
+
+    <!-- Voice settings -->
+    <string name="voice_subtitle">Tune speech speed, pitch, and how incoming alerts are announced.</string>
+    <string name="voice_section_playback">Voice &amp; Speed</string>
+    <string name="voice_rate_label">Speech rate</string>
+    <string name="voice_pitch_label">Voice pitch</string>
+    <string name="voice_locale_label">Voice language</string>
+    <string name="voice_test_button">Preview current voice</string>
+    <string name="voice_sample_title">Voice check</string>
+    <string name="voice_sample_body">Hello! This is your spoken alert voice at the current speed. Share text from any app to hear it read aloud automatically.</string>
+    <string name="voice_section_behavior">Alert reading style</string>
+    <string name="voice_auto_speak_title">Auto-speak incoming content</string>
+    <string name="voice_auto_speak_desc">Read aloud automatically whenever content arrives from another app</string>
+    <string name="voice_prefix_title">Announce source name first</string>
+    <string name="voice_prefix_desc">For example: “Alert from Mail: …” instead of reading body text only</string>
+    <string name="voice_shorten_links_title">Shorten web links</string>
+    <string name="voice_shorten_links_desc">Replace long URLs with the phrase “a link”</string>
+    <string name="voice_quiet_mode_title">Quiet mode</string>
+    <string name="voice_quiet_mode_desc">Still save incoming content to Inbox without speaking automatically</string>
+    <string name="voice_max_length_label">Maximum spoken length</string>
+    <string name="length_short">Short (200 chars)</string>
+    <string name="length_medium">Medium (450 chars)</string>
+    <string name="length_full">Full text</string>
+    <string name="tts_error_init">Unable to start the device text-to-speech engine.</string>
+    <string name="tts_fallback_locale_note">Using your device default voice because the selected language pack is not installed.</string>
+
+    <!-- Snackbar & confirmation -->
+    <string name="snackbar_copied">Copied to clipboard</string>
+    <string name="snackbar_clipboard_empty">Clipboard is empty</string>
+    <string name="snackbar_deeplink_failed">Could not launch test deep link</string>
+    <string name="snackbar_received_format">Received content from %1$s</string>
+    <string name="snackbar_cleared_history">Cleared history (pinned items kept)</string>
+    <string name="dialog_clear_title">Clear received history?</string>
+    <string name="dialog_clear_body">Unpinned alerts will be removed from this device. Pinned items will stay saved.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_clear">Clear</string>
+
+    <!-- Background playback notification -->
+    <string name="notification_channel_playback_name">Background reading</string>
+    <string name="notification_channel_playback_desc">Keeps speech playback active when content is sent from another app</string>
+    <string name="notification_speaking_title">Reading from %1$s</string>
+    <string name="notification_preparing_title">Preparing to read…</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_skip">Next</string>
+</resources>
