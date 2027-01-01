@@ -150,4 +150,7 @@
     <string name="notification_preparing_title">Đang chuẩn bị đọc…</string>
     <string name="notification_action_stop">Dừng đọc</string>
     <string name="notification_action_skip">Bỏ qua</string>
+
+    <!-- About -->
+    <string name="app_version_format">DropSpeak v%1$s</string>
 </resources>

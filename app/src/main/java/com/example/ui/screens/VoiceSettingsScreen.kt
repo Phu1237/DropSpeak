@@ -36,7 +36,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.example.BuildConfig
 import com.example.R
 import com.example.data.repository.ReaderSettings
 import com.example.speech.SpeechEngineState
@@ -337,8 +339,19 @@ fun VoiceSettingsScreen(
                 }
             }
 
-            item(key = "voice_bottom_spacer") {
-                Spacer(modifier = Modifier.height(12.dp))
+            item(key = "app_version") {
+                Text(
+                    text = stringResource(R.string.app_version_format, BuildConfig.VERSION_NAME),
+                    style = MaterialTheme.typography.labelMedium.copy(
+                        fontFamily = JetBrainsMonoFontFamily
+                    ),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 4.dp, bottom = 12.dp)
+                        .testTag("app_version_label")
+                )
             }
         }
     }

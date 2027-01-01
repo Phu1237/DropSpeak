@@ -1,0 +1,15 @@
+<vi-VN>
+Bản phát hành 0.2 của DropSpeak:
+• Cải thiện độ ổn định khi đọc thông báo ngầm từ các ứng dụng khác mà không cần mở màn hình.
+• Tối ưu hóa xử lý hàng đợi giọng đọc và chuyển tiếp mượt mà giữa nhiều nội dung liên tiếp.
+• Hiển thị thông tin phiên bản trong phần cài đặt Giọng đọc.
+• Tối ưu hiệu năng và cải thiện độ tin cậy chung trên các phiên bản Android mới.
+</vi-VN>
+
+<en-US>
+DropSpeak 0.2 release:
+• Improved stability for background speech playback when receiving content from other apps without opening the UI.
+• Smoother speech queue handling across consecutive incoming alerts.
+• Added app version info to the Voice settings screen.
+• General performance and reliability improvements across modern Android versions.
+</en-US>

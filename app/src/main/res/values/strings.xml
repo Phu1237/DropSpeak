@@ -150,4 +150,7 @@
     <string name="notification_preparing_title">Preparing to read…</string>
     <string name="notification_action_stop">Stop</string>
     <string name="notification_action_skip">Next</string>
+
+    <!-- About -->
+    <string name="app_version_format">DropSpeak v%1$s</string>
 </resources>
